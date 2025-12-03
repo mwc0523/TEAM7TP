@@ -48,7 +48,7 @@ public class Main {
         BufferedReader br1 = new BufferedReader(
                 new InputStreamReader(new FileInputStream("input1.txt"))
         );
-        sb.append("1. 그래프 탐방 수행 결과\n");
+        sb.append("1. 그래프 탐방 수행 결과\n\n");
 
         String line;
         int idx = 1;
@@ -102,7 +102,7 @@ public class Main {
             bfs(1);
             sb.append("\n");
 
-            sb.append("============================\n");
+            sb.append("============================\n\n");
             idx++;
         }
         br1.close();
@@ -120,7 +120,7 @@ public class Main {
                 new InputStreamReader(new FileInputStream("input2.txt"))
         );
 
-        sb.append("2. 최단 경로 구하기 수행 결과\n");
+        sb.append("2. 최단 경로 구하기 수행 결과\n\n");
 
         idx = 1;
 
@@ -157,7 +157,7 @@ public class Main {
 
             dijkstra();
 
-            sb.append("=========================\n");
+            sb.append("=========================\n\n");
             idx++;
         }
         br2.close();
