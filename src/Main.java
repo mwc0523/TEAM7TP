@@ -12,8 +12,8 @@ import java.util.*;
  *  - Dijkstra 최단 경로 탐색
  *
  * 입력 파일
- *  - input1.txt : 그래프 탐방(DFS, BFS)
- *  - input2.txt : 최단 경로(Dijkstra)
+ *  - input1.txt : 그래프 탐방 DFS, BFS
+ *  - input2.txt : 최단 경로 Dijkstra
  *
  * 실행 환경
  *  - Java SE
@@ -215,9 +215,7 @@ public class Main {
      * ============================
      * [4] Dijkstra 최단 경로 알고리즘
      * - 인접 행렬 기반 구현
-     * - 경로 길이가 같은 경우 (< 조건)만 갱신
-     *
-     * [오버플로우 방지 개선]
+     * - 경로 길이가 같은 경우만 갱신
      * dist[x]가 Integer.MAX_VALUE일 경우
      * dist[x] + graph[x][i] 연산 시 오버플로우가 발생할 수 있으므로
      * dist[x] != Integer.MAX_VALUE 조건을 반드시 추가하여 안전하게 처리함
@@ -269,7 +267,7 @@ public class Main {
      * ============================
      * 최단 경로 출력 함수
      * - prev 배열을 스택으로 역추적하여
-     *   시작 정점(1)부터 목적 정점까지 출력
+     *   시작 정점(1)부터 출력
      * ============================
      */
     static void printPath(int[] prev, int x) {
